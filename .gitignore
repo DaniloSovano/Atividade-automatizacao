@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais (Essencial ignorar)
+venv/
+.venv/
+env/
+ENV/
+
+# Configurações de IDEs (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Variáveis de Ambiente (Segurança!)
+.env
+
+# Docker
+.docker/
+# Ignorar dados de bases de dados locais se usares volumes
+postgres_data/
+
+# Testes e Cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sistema Operativo (Ubuntu/Linux e Windows)
+.DS_Store
+Thumbs.db
+*.log
